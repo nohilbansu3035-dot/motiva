@@ -1,0 +1,7 @@
+project_id = "jbohiotyltipkfqefgmr"
+
+[functions.verify-password]
+verify_jwt = false
+
+[functions.ai-assistant]
+verify_jwt = false
